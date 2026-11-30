@@ -10,6 +10,27 @@ I build web apps. Most of my work is TypeScript, React, and Node.
 
 </div>
 
+## Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,java,react,nextjs,nodejs,postgres,mongodb,redis,aws,docker,firebase,vercel&perline=7" alt="TypeScript, JavaScript, Python, Java, React, Next.js, Node.js, PostgreSQL, MongoDB, Redis, AWS, Docker, Firebase, and Vercel" />
+</div>
+
+## GitHub
+
+<div align="center">
+  <a href="https://github.com/see-k">
+    <img src="https://github-readme-stats.vercel.app/api?username=see-k&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6366F1&icon_color=6366F1&text_color=C9D1D9" alt="GitHub stats" height="180"/>
+  </a>
+  <a href="https://github.com/see-k">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=see-k&layout=donut&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6366F1&text_color=C9D1D9&langs_count=6" alt="Most used languages" height="180"/>
+  </a>
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=see-k&theme=tokyonight&hide_border=true&background=0D1117&ring=6366F1&fire=6366F1&currStreakLabel=6366F1&sideLabels=C9D1D9&dates=8B949E" alt="Contribution streak" />
+</div>
+
 ## Projects
 
 ```mermaid
@@ -46,24 +67,3 @@ flowchart LR
 - [Neural Drive](https://neural-drive.web.app/) — an interactive look at how neural networks work
 
 More on the [portfolio](https://www.chikeokonta.com/#/projects).
-
-## Stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,java,react,nextjs,nodejs,postgres,mongodb,redis,aws,docker,firebase,vercel&perline=7" alt="TypeScript, JavaScript, Python, Java, React, Next.js, Node.js, PostgreSQL, MongoDB, Redis, AWS, Docker, Firebase, and Vercel" />
-</div>
-
-## GitHub
-
-<div align="center">
-  <a href="https://github.com/see-k">
-    <img src="https://github-readme-stats.vercel.app/api?username=see-k&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6366F1&icon_color=6366F1&text_color=C9D1D9" alt="GitHub stats" height="180"/>
-  </a>
-  <a href="https://github.com/see-k">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=see-k&layout=donut&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6366F1&text_color=C9D1D9&langs_count=6" alt="Most used languages" height="180"/>
-  </a>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=see-k&theme=tokyonight&hide_border=true&background=0D1117&ring=6366F1&fire=6366F1&currStreakLabel=6366F1&sideLabels=C9D1D9&dates=8B949E" alt="Contribution streak" />
-</div>
