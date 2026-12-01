@@ -60,10 +60,11 @@ flowchart LR
   models --> nd
 ```
 
-- [NodeEnterprise.ai](https://nodeenterprise.ai/) — enterprise AI for business workflows
+- [Neural Drive](https://neural-drive.web.app/) — an interactive look at how neural networks work
 - [FinoCurve](https://finocurve.com/) — a privacy-first portfolio tracker for stocks, crypto, property, loans, and cash
 - [Synexura](https://synexura.com/) — open-source healthcare app for preventive care, with ML, AI therapy, and 3D health twins
 - [Fortify Risk AI](https://fortifyriskai-lp-app.vercel.app/) — risk assessment and management
-- [Neural Drive](https://neural-drive.web.app/) — an interactive look at how neural networks work
+- [NodeEnterprise.ai](https://nodeenterprise.ai/) — enterprise AI for business workflows
+
 
 More on the [portfolio](https://www.chikeokonta.com/#/projects).
